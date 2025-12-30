@@ -1,0 +1,115 @@
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  padding: 60px 20px;
+  // background: linear-gradient(135deg, #0d0d0d, #1a1a1a); // NEW: subtle gradient background
+  background-color: #666666;
+  border-radius: 15px; // optional: soft rounded edges
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3); // subtle shadow
+
+  h2 {
+    font-size: 2.5rem;
+    // color: #ff6f61; // NEW: accent color different from Skills section
+    color: #00f7ff;
+    margin-bottom: 50px;
+  }
+
+  .projects-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+
+    .project-card {
+      background: #222; // lighter than container for contrast
+      padding: 25px;
+      border-radius: 15px;
+      flex: 1 1 300px;
+      text-align: left;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      height: 220px;
+
+      &:hover {
+        transform: translateY(-10px);
+        // box-shadow: 0 15px 35px rgba(255, 111, 97, 0.3); // matches section accent
+        box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
+      }
+
+      h3 {
+        // color: #ff6f61; // matches section accent
+        color: #00f7ff;
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+      }
+
+      p {
+        color: #ccc;
+        font-size: 1rem;
+        margin-bottom: 10px;
+      }
+
+      span {
+        display: block;
+        color: #888;
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+      }
+
+      .project-link {
+        // display: inline-block;
+        // padding: 8px 20px;
+        // background: linear-gradient(135deg, #ff6f61, #ff9a76); // gradient matches section accent
+        // background-color: #00f7ff;
+        // color: #000;
+        // font-weight: 600;
+        // border-radius: 25px;
+        // text-decoration: none;
+        // transition: 0.3s;
+
+        &:hover {
+          transform: scale(1.1);
+          // box-shadow: 0 5px 20px rgba(255, 111, 97, 0.4);
+          box-shadow: 0 5px 20px rgba(0, 255, 255, 0.4);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .projects-container {
+    max-width: 100%;
+    padding: 60px 20px;
+    background-color: #555;
+  }
+
+  .projects-container h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #00ffff;
+  }
+
+  .projects-grid {
+    gap: 28px;
+  }
+
+  .projects-grid .project-card {
+    flex: 1 1 45%;
+    padding: 28px;
+    background: #1a1a1a;
+  }
+
+  .projects-grid .project-card h3 {
+    font-size: 22px;
+    color: #00f7ff;
+  }
+
+  .projects-grid .project-card p {
+    font-size: 16px;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+}
+

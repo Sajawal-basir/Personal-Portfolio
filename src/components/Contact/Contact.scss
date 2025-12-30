@@ -1,0 +1,89 @@
+.contact-container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #111, #1a1a1a); // NEW: subtle gradient background
+  border-radius: 15px; // soft rounded edges
+  box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3); // subtle shadow
+
+  h2 {
+    font-size: 2.5rem;
+    // color: #ff6f61; // NEW: section accent color
+    color: #00f7ff;
+    margin-bottom: 40px;
+  }
+
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+    .form-group {
+      position: relative;
+      input,
+      textarea {
+        width: 100%;
+        padding: 15px 15px 15px 10px;
+        background: #222; // lighter than container for contrast
+        border: 2px solid #333;
+        border-radius: 10px;
+        color: #fff;
+        font-size: 1rem;
+        outline: none;
+        transition: 0.3s;
+
+        &:focus {
+          border-color: #00f7ff;; // matches section accent
+          // color: #00f7ff;
+        }
+
+        &:focus + label,
+        &:not(:placeholder-shown) + label {
+          top: -10px;
+          left: 10px;
+          font-size: 0.8rem;
+          // color: #ff6f61;
+          color: #00f7ff;
+        }
+      }
+
+      label {
+        position: absolute;
+        top: 50%;
+        left: 10px;
+        transform: translateY(-50%);
+        color: #aaa;  
+        pointer-events: none;
+        transition: 0.3s;
+      }
+
+      textarea {
+        resize: vertical;
+        min-height: 120px;
+      }
+    }
+
+    button {
+      padding: 12px 30px;
+      // background: linear-gradient(135deg, #ff6f61, #ff9a76); // gradient matches accent
+      background-color:  #00f7ff;;
+      color: #000;
+      // color: #00f7ff; 
+      font-weight: 600;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: 0.3s;
+      align-self: center;
+
+      &:hover {
+        transform: scale(1.05);
+        // box-shadow: 0 5px 20px rgba(255, 111, 97, 0.4); 
+        box-shadow: 0 5px 20px  #00f7ff;;
+      }
+    }
+  }
+}
+
+
