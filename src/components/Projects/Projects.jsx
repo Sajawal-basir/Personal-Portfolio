@@ -8,13 +8,13 @@ const projects = [
     name: "Real Estate Website",
     description: "A modern real estate website built with React.js and SCSS.",
     tech: "React.js | SCSS | Framer Motion",
-    link: "#",
+    link: "https://real-estate-ten-woad.vercel.app/",
   },
   {
     name: "Portfolio Website",
     description: "Personal portfolio website with smooth animations.",
     tech: "React.js | Framer Motion | CSS",
-    link: "#",
+    link: "https://sajawalbasir-portfolio-web.vercel.app/",
   },
   // {
   //   name: "E-commerce App",
@@ -26,7 +26,7 @@ const projects = [
     name: "Edusity",
     description: "Full-featured e-commerce application with cart and payment integration.",
     tech: "React.js | Redux | Stripe API",
-    link: "#",
+    link: "https://edusity-woad-two.vercel.app/",
   },
   
 ];
@@ -50,7 +50,7 @@ const Projects = () => {
             <p>{project.description}</p>
             <span>{project.tech}</span>
             <a href={project.link} className="project-link">
-              {/* View Project */}
+              View Project
             </a>
           </motion.div>
         ))}
