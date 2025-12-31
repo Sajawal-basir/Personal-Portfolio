@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { FaGithub, FaLinkedin, FaTwitter, FaFacebook } from "react-icons/fa";
+import { FaGithub, FaLinkedin,  FaFacebook, FaWhatsapp } from "react-icons/fa";
 import "./Footer.scss";
 
 const Footer = () => {
@@ -23,7 +23,6 @@ const Footer = () => {
             <FaLinkedin />
           </a>
           <a href="https://www.facebook.com/sajawal.basir.9?checkpoint_src=any" target="_blank" rel="noreferrer">
-            {/* <FaTwitter /> */}
             <FaFacebook/>
           </a>
         </div>
